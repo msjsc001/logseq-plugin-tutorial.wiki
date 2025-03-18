@@ -120,6 +120,7 @@
 		- 后期如果要**把插件传到官方社区**
 			- 1、把这个地址给AI https://github.com/logseq/marketplace 后问AI怎么把插件提交即可，基本按流程全部AI都能搞定，另外你也可以提示AI叫AI全权控制你的github让它自己操作，就更方便。
 			- 2、注意下边这段提示也提交给AI提示AI在“构建插件”注意规避问题
+				- 🔴🔴如果GitHub Actions 构建失败就在本地构建即可，不用再在GitHub Actions 反复构建。完全绕过 Actions执行！
 				- 插件构建的经验：失败的流程：
 					- 使用 GitHub Actions 自动构建（失败原因：配置复杂，TypeScript 编译问题）
 					- 使用 vite 构建（失败原因：配置问题，依赖复杂）
