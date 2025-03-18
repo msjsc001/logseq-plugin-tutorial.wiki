@@ -28,7 +28,7 @@
 	- **中文**
 		- 界面是英文的，但可以用插件改成中文：
 			- 同样在扩展里搜 Chinese，安装 **"Chinese (Simplified) Language Pack"**，重启VS Code后就变成中文了。
-- **1.2、** 准备开发环境
+- **1.2、准备开发环境** 
 	- 安装Node.js
 		- Node.js 是一个运行 JavaScript 的工具，接下来的 Logseq 插件开发需要它，我们不用过多的了解它是什么，只要安装就好。
 		- 去官网 [https://nodejs.org/en，下载LTS版按提示安装即可。安装后，打开终端（Windows](https://nodejs.org/en%EF%BC%8C%E4%B8%8B%E8%BD%BDLTS%E7%89%88%E6%8C%89%E6%8F%90%E7%A4%BA%E5%AE%89%E8%A3%85%E5%8D%B3%E5%8F%AF%E3%80%82%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%EF%BC%88Windows) 用 CMD 或 PowerShell），输入 node -v，如果显示版本号（比如 v20.x.x），说明安装成功。
