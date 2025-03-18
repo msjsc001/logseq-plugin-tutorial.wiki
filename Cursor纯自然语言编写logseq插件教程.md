@@ -2,7 +2,7 @@
 - 注：
 	- 这个教程后边我还会更新怎么发布插件到logseq社区等等，时间有限就先教会大家怎么写插件。最后编写时间，2025-03-18。
 	- 因为时间有限我现在只能写一个能把插件跑出来的大致流程，在下边教程基础上需要深化使用Cursor或有别的问题的的建议第一直接问grok、gemini 第二查找相关视频教程学习，。
-- **1、安装VScode**
+- 🚩**1、安装VScode**
 	- 这是一个编辑器，用来编辑代码的。
 	- **下载 VS Code**
 		- 打开你的浏览器（比如Chrome、Edge）。
@@ -28,7 +28,7 @@
 	- **中文**
 		- 界面是英文的，但可以用插件改成中文：
 			- 同样在扩展里搜 Chinese，安装 **"Chinese (Simplified) Language Pack"**，重启VS Code后就变成中文了。
-- **1.2、准备开发环境** 
+- 🚩**1.2、准备开发环境** 
 	- 安装Node.js
 		- Node.js 是一个运行 JavaScript 的工具，接下来的 Logseq 插件开发需要它，我们不用过多的了解它是什么，只要安装就好。
 		- 去官网 [https://nodejs.org/en，下载LTS版按提示安装即可。安装后，打开终端（Windows](https://nodejs.org/en%EF%BC%8C%E4%B8%8B%E8%BD%BDLTS%E7%89%88%E6%8C%89%E6%8F%90%E7%A4%BA%E5%AE%89%E8%A3%85%E5%8D%B3%E5%8F%AF%E3%80%82%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%EF%BC%88Windows) 用 CMD 或 PowerShell），输入 node -v，如果显示版本号（比如 v20.x.x），说明安装成功。
@@ -39,7 +39,7 @@
 		- 而后在c:/logseq-word-count-plugin> 下
 			- 填入“npm install”（安装依赖）
 			- 填入“npm run build”（构建插件）
-- **2、安装Cursor**
+- 🚩**2、安装Cursor**
 	- 这个是主要用于编写插件文件的自动AI编写代码软件，一般能免费使用14天。
 	- **1. 下载Cursor**
 		- 打开浏览器，输入网址：https://www.cursor.com/，按回车进入官网。
@@ -81,7 +81,7 @@
 			- 登录Log in
 			- 注册账号Sing Up（需要邮箱）
 			- 注册并登录后就可以使用了
-- **3、使用Cursor写logseq插件**
+- 🚩**3、使用Cursor写logseq插件**
 	- **1、注意到右上角齿轮旁，有左侧栏、底栏、右栏按钮**
 	- **2、汉化界面**
 		- 我们打开左侧栏，找到小积木的图标一般是“四个口字”组成的
