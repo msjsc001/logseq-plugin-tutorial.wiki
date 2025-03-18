@@ -111,4 +111,5 @@
 			- 请打开logseq 设置-高级设置-开发者模式
 			- 再打开 插件-手动导入插件-选择插件文件夹
 			- 就可以用了，如果有任何问题，回馈给AI就行
-		- 有任何不懂的请问ai，后期把传到官方社区把这个地址给AI https://github.com/logseq/marketplace 后问AI怎么把插件提交即可，另外你也可以提示AI叫AI全权控制你的github让它自己操作，就更方便。
+		- 有任何不懂的请问Cursor内的ai或grok，基本都能搞定。
+		- 后期如果要把插件传到官方社区把这个地址给AI https://github.com/logseq/marketplace 后问AI怎么把插件提交即可，基本按流程全部AI都能搞定，另外你也可以提示AI叫AI全权控制你的github让它自己操作，就更方便。
