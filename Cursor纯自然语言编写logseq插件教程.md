@@ -1,0 +1,112 @@
+- 我尽量用最简单的语言教会毫无基础的人如何用自然语言编写logseq插件（win系统下）
+
+- 注意这个教程后边我还会更新最后编写时间，2025-03-18。
+- 1、安装VScode
+	- 这是一个编辑器，用来编辑代码的。
+	- **下载 VS Code**
+		- 打开你的浏览器（比如Chrome、Edge）。
+		- 在地址栏输入：https://code.visualstudio.com/，然后按回车。
+			- 进入官网后，点击页面中间的大蓝色按钮 **"Download for Windows"**（下载Windows版）。
+		- 下载会自动开始，文件会保存到你的电脑上（通常在“下载”文件夹里），文件名类似 VSCodeUserSetup-x.x.x.exe（x.x.x是版本号）。
+	- **安装 VS Code**
+		- 找到刚才下载的文件，双击打开它。
+		- 弹出一个安装向导窗口：
+			- 第一步：点 **"I accept the agreement"**（我接受协议），然后点击 **"Next"**（下一步）。
+			- 第二步：默认安装路径可以不用改，直接点 **"Next"**。
+			- 第三步：选择开始菜单文件夹，默认就好，再点 **"Next"**。
+			- 第四步：勾选你想要的选项（建议全勾上，尤其是“Add to PATH”和“Register Code as an editor”），然后点 **"Next"**。
+			- 最后：点 **"Install"**（安装），等待几秒钟，安装完成后再点 **"Finish"**（完成）。
+	- **打开 VS Code**
+		- 安装完成后，桌面上可能会有一个VS Code图标，双击它就能打开。
+		- 如果没有桌面图标，可以按键盘上的 **Windows键**（键盘上有Windows标志的那个），然后输入 Visual Studio Code，搜索到后点击打开。
+	- **简单使用**
+		- 打开后，你会看到一个欢迎界面。
+		- 点击左侧栏的 **文件图标**（像一张纸），然后点 **"New File"**（新建文件）。
+		- 输入一些文字，比如 Hello World，然后按 **Ctrl + S** 保存，选个位置（比如桌面），文件名可以写 test.txt。
+		- 保存后，你就成功创建并保存了一个文件！
+	- **中文**
+		- 界面是英文的，但可以用插件改成中文：
+			- 同样在扩展里搜 Chinese，安装 **"Chinese (Simplified) Language Pack"**，重启VS Code后就变成中文了。
+- **1.2、**准备开发环境
+	- 安装Node.js
+		- Node.js 是一个运行 JavaScript 的工具，接下来的 Logseq 插件开发需要它，我们不用过多的了解它是什么，只要安装就好。
+		- 去官网 [https://nodejs.org/en，下载LTS版按提示安装即可。安装后，打开终端（Windows](https://nodejs.org/en%EF%BC%8C%E4%B8%8B%E8%BD%BDLTS%E7%89%88%E6%8C%89%E6%8F%90%E7%A4%BA%E5%AE%89%E8%A3%85%E5%8D%B3%E5%8F%AF%E3%80%82%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%EF%BC%88Windows) 用 CMD 或 PowerShell），输入 node -v，如果显示版本号（比如 v20.x.x），说明安装成功。
+	- 安装依赖（在Cursor写好插件后才需要操作这步，AI一般会提示你这样操作，现在这步不需要操作）
+		- 打开命令提示符（Windows）
+		- 填入`cd 你的插件路径`后回车
+			- 比如` cd c:/logseq-word-count-plugin`
+		- 而后在c:/logseq-word-count-plugin> 下
+			- 填入“npm install”（安装依赖）
+			- 填入“npm run build”（构建插件）
+- **2、安装Cursor**
+	- 这个是主要用于编写插件文件的自动AI编写代码软件，一般能免费使用14天。
+	- **1. 下载Cursor**
+		- 打开浏览器，输入网址：https://www.cursor.com/，按回车进入官网。
+			- 点击页面上的 **"Download"**（下载）按钮，系统是windows的就选择windows的。
+		- 选择 **"Windows"** 版本，点击下载，文件会自动保存到你的“下载”文件夹，文件名类似 Cursor-x.x.x.exe（x.x.x是版本号）。
+	- **2. 安装Cursor**
+		- 找到下载的文件，双击打开。
+		- 弹出的安装向导窗口：
+			- 点 **"I accept the agreement"**（我接受协议），然后点击 **"Next"**（下一步）。
+			- 默认安装路径可以不用改（通常是 C:Users\你的用户名AppDataLocalProgramsCursor），直接点 **"Next"**。
+			- 继续点 **"Next"**，直到看到 **"Install"**（安装），点击开始安装。
+			- 安装完成后，点 **"Finish"**（完成），Cursor会自动启动。
+			-
+			  > **注意**：安装Cursor不会覆盖或影响你现有的VS Code，它们是独立运行的两个程序。  
+	- 3.打开并初步设置Cursor
+		- 打开后（这个界面可能没有），如果Cursor会问你是否导入VS Code的设置和扩展：
+			- 选择 **"Import from VS Code"**（从VS Code导入），这样你的插件、主题等会自动同步过来。
+			- 如果不需要导入，可以选 **"Skip"**（跳过）。
+		- 第一次打开后的配置（第一个界面）
+			- Keyboard选择
+				- Default (VS Code)
+			- Language for Al （填写）
+				- 中文
+			- Codebase-wide（默认打开）
+				- Enabled
+			- AddTerminalCommand
+				- 有两项目选择
+				- +Install"code"command
+				- +Install"cursor"Continue （在这相的前边点一下变成小勾）
+			- 上边配置完后点击右下角 Continue
+		- 在VSCodeExtensions（第二个界面）
+			- 直接点Use Extensions
+		- 在Data Preferences（第三个界面）
+			- 看你意愿选择
+			- Help Improve Cursor（让Cursor收集数据优化）
+			- Privacy Mode（不让Cursor收集数据优化）
+			- 点击右下角 Continue
+		- 在You're all set!（此四个界面）
+			- 登录Log in
+			- 注册账号Sing Up（需要邮箱）
+			- 注册并登录后就可以使用了
+- **3、使用Cursor写logseq插件**
+	- **1、注意到右上角齿轮旁，有左侧栏、底栏、右栏按钮**
+	- **2、汉化界面**
+		- 我们打开左侧栏，找到小积木的图标一般是“四个口字”组成的
+		- 输入Chinese后安装后重启软件就是中文界面
+		- 如果是之前安装过现在Cursor界面还是英文的，请卸载后再安装
+	- **3、插件编写，我们点开左（文件夹）、右栏（AI聊天界面）**
+		- 在左栏上选择“打开文件夹”一个你要为logseq插件存放文件夹的位置，文件夹名字请命名为“logseq-英文插件名-plugin”这样的格式。
+		- 选择好后在右侧填写需求（下变内容写好请复制到AI聊天窗）
+			- 我是一个完全零基础的程序小白，请你帮我写一个logseq笔记软件的【填入你的要求】插件需求是：
+				- 【写你具体需求】
+				- 另外，请结合我的需求我所有步骤和细节都由你来设计和完成。
+				- 另外，写完后请提示我接下来该如何才能用到logseq上，以及告诉我这些文件的作用，还有不能使用时怎么办，请尽量详细。
+			- 下边是logseq的API文档，请你些写前进行参考：
+				- https://github.com/logseq/logseq-plugin-samples
+					- 通过上边连接找到的 https://plugins-doc.logseq.com/logseq/caller
+						- 通过上边连接右侧找到的 https://logseq.github.io/plugins/
+	- 4、备注
+		- 一般只要使用上边的提示词就可以编写logseq插件了，编写好后
+			- AI会提示你怎么用比如如下AI都会提示你，只要按AI的来操作即可。以下是提示例子：
+				- **清理并重新安装依赖**
+				- **清理并重新安装依赖**
+				- **在 Logseq 中重新加载插件**
+				- **清理旧文件**
+				- **安装依赖**
+				- **构建项目**
+			- 请打开logseq 设置-高级设置-开发者模式
+			- 再打开 插件-手动导入插件-选择插件文件夹
+			- 就可以用了，如果有任何问题，回馈给AI就行
+		- 有任何不懂的请问ai
