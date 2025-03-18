@@ -1,8 +1,10 @@
 - 我尽量用最简单的语言教会毫无基础的人如何用自然语言编写logseq插件（win系统下），你可以复制到你的logseq中看。
 - 注：
-	- 这个教程后边我还会更新怎么发布插件到logseq社区等等，时间有限就先教会大家怎么写插件。最后编写时间，2025-03-18。
+	- 时间有限就先教会大家（高手请忽略本教程）怎么写插件，尾部简单的提及怎么发布到插件社区社区。最后编写时间，2025-03-18。
 	- 因为时间有限我现在只能写一个能把插件跑出来的大致流程，在下边教程基础上需要深化使用Cursor或有别的问题的的建议第一直接问grok、gemini 第二查找相关视频教程学习。
 	- 建议购买好Cursor的如果不打算冲Cursor的pro，建议到某宝买到周号（某宝）再进行操作，防止操作到中途提示冲pro聊天断掉，它的聊天是独立捆绑账号的。
+	- 这篇文可能有时效性，未来的AI写插件应该会更简单，未来如果本文无法适用时，请通过AI提问，寻找更好的解法。
+	- 这个教程动手和提问能力差耐心的，就别继续看下去，因为这篇文更多是一个流程引导，很多地方需要你与AI交流积极的动手完成。
 - 🚩**1、安装VScode**
 	- 这是一个编辑器，用来编辑代码的。
 	- **下载 VS Code**
@@ -29,10 +31,10 @@
 	- **中文**
 		- 界面是英文的，但可以用插件改成中文：
 			- 同样在扩展里搜 Chinese，安装 **"Chinese (Simplified) Language Pack"**，重启VS Code后就变成中文了。
-- 🚩**1.2、准备开发环境** 
+- 🚩**1.2、准备开发环境**
 	- 安装Node.js
 		- Node.js 是一个运行 JavaScript 的工具，接下来的 Logseq 插件开发需要它，我们不用过多的了解它是什么，只要安装就好。
-		- 去官网 [https://nodejs.org/en，下载LTS版按提示安装即可。安装后，打开终端（Windows](https://nodejs.org/en%EF%BC%8C%E4%B8%8B%E8%BD%BDLTS%E7%89%88%E6%8C%89%E6%8F%90%E7%A4%BA%E5%AE%89%E8%A3%85%E5%8D%B3%E5%8F%AF%E3%80%82%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%EF%BC%88Windows) 用 CMD 或 PowerShell），输入 node -v，如果显示版本号（比如 v20.x.x），说明安装成功。
+		- 去官网 [[https://nodejs.org/en，下载LTS版按提示安装即可。安装后，打开终端（Windows](https://nodejs.org/en%EF%BC%8C%E4%B8%8B%E8%BD%BDLTS%E7%89%88%E6%8C%89%E6%8F%90%E7%A4%BA%E5%AE%89%E8%A3%85%E5%8D%B3%E5%8F%AF%E3%80%82%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%EF%BC%88Windows)](https://nodejs.org/en%EF%BC%8C%E4%B8%8B%E8%BD%BDLTS%E7%89%88%E6%8C%89%E6%8F%90%E7%A4%BA%E5%AE%89%E8%A3%85%E5%8D%B3%E5%8F%AF%E3%80%82%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%EF%BC%88Windows) 用 CMD 或 PowerShell），输入 node -v，如果显示版本号（比如 v20.x.x），说明安装成功。
 	- 安装依赖（在Cursor写好插件后才需要操作这步，AI一般会提示你这样操作，现在这步不需要操作）
 		- 打开命令提示符（Windows）
 		- 填入`cd 你的插件路径`后回车
@@ -111,5 +113,40 @@
 			- 请打开logseq 设置-高级设置-开发者模式
 			- 再打开 插件-手动导入插件-选择插件文件夹
 			- 就可以用了，如果有任何问题，回馈给AI就行
-		- 有任何不懂的请问Cursor内的ai或grok，基本都能搞定。
-		- 后期如果要把插件传到官方社区把这个地址给AI https://github.com/logseq/marketplace 后问AI怎么把插件提交即可，基本按流程全部AI都能搞定，另外你也可以提示AI叫AI全权控制你的github让它自己操作，就更方便。
+		- 有任何不懂的请问AI
+			- Cursor内的ai或grok，基本都能搞定。
+			- 如果有重复出现3、5次同样的问题卡壳，叫AI思考更好的解决方式或其它解决方式，不要再重复去试。
+			- 在Cursor对话框内善用这些提示词“这个问题交给你全权去处理、请你帮我全部处理、你不能处理的告诉我我来处理、我想不到的请你帮我完善补充”
+		- 后期如果要**把插件传到官方社区**
+			- 1、把这个地址给AI https://github.com/logseq/marketplace 后问AI怎么把插件提交即可，基本按流程全部AI都能搞定，另外你也可以提示AI叫AI全权控制你的github让它自己操作，就更方便。
+			- 2、注意下边这段提示也提交给AI提示AI在“构建插件”注意规避问题
+				- 插件构建的经验：失败的流程：
+					- 使用 GitHub Actions 自动构建（失败原因：配置复杂，TypeScript 编译问题）
+					- 使用 vite 构建（失败原因：配置问题，依赖复杂）
+					- 使用 npm run build（失败原因：构建脚本配置问题）
+				- 成功的流程：
+					- a. 准备文件：
+						- index.html (加载插件)
+						- index.js (插件逻辑)
+						- manifest.json (插件配置)
+						- icon.svg (插件图标)
+						- README.md (说明文档)
+					- b. 构建命令：
+						- mkdir -p dist
+						- cp index.js index.html manifest.json icon.svg README.md dist/
+						- cd ..
+						- Compress-Archive -Path dist/* -DestinationPath logseq-word-count-plugin.zip -Force
+					- c. 手动发布：
+						- 在 GitHub 创建新的 Release
+						- 上传生成的 zip 文件
+					- 下次构建建议：
+						- 保持简单，使用纯 JavaScript 而不是 TypeScript
+						- 使用本地手动构建而不是复杂的自动化流程
+						- 使用 PowerShell 的 Compress-Archive 命令打包
+						- 手动创建 Release 并上传文件
+					- 关键点：
+						- 确保 index.html 正确引用了 Logseq 的库和插件文件
+						- 保证所有必需文件都被复制到 dist 目录
+						- zip 文件必须包含所有文件且在根目录下
+						- Release 时手动上传构建好的 zip 文件
+					- 这样的流程虽然不是全自动的，但是简单可靠，适合快速迭代开发。等插件稳定后，再考虑添加自动化构建流程。
