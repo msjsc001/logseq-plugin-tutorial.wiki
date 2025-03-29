@@ -14,6 +14,8 @@
 		- ![image](https://github.com/user-attachments/assets/bd8e0cf4-6c3b-4684-bb84-8a7e8f534d32)
 	- 案例：可以把伪代码用logseq写好后，更新到Cursor（或Roo Code）处理的文件夹中，提示AI“程序整体的结构在“伪代码.md”中。现在我要xx功能这是片段伪代码：[加上你的伪代码]
 		- ![image](https://github.com/user-attachments/assets/07aa41d7-ad20-418c-b6cd-a598802c83db)
+	- 你也可以让AI写一个md文件跟进你们在做什么，因为太过于复杂人很容易跟不上：下边是例子
+		- ![image](https://github.com/user-attachments/assets/28912fa8-593c-4dcb-8a21-30ec365565a1)
 
 ---
 - 🚩**1、安装VScode**
