@@ -10,7 +10,9 @@
 ## 🚩基本准备
 - 1、[安装VScode](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E5%AE%89%E8%A3%85VScode)
 - 2、[准备开发环境](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E5%87%86%E5%A4%87%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
-- 3、[安装Cursor](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E5%AE%89%E8%A3%85Cursor)
+- 3、[安装Cursor](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E5%AE%89%E8%A3%85Cursor) 
+	- 对于第3、步和第4、步，目前我更推荐使用`VScode编辑器+RooCode插件+Gemini 2.5 Pro模型`这里就不具体写更新如何使用了网上很多教程。这里的`安装Cursor`、`使用Cursor写logseq插件`依然是个好的参考，但编程效果就目前而言最好的是`VScode编辑器+RooCode插件+Gemini 2.5 Pro模型`。之前 `Cursor` 是最好的
+
 ---
 ## 🚩插件编写、使用、同步到官方
 - 4、[使用Cursor写logseq插件](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E4%BD%BF%E7%94%A8Cursor%E5%86%99logseq%E6%8F%92%E4%BB%B6)
