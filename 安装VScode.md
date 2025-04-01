@@ -1,0 +1,26 @@
+- 🚩**安装VScode**
+	- 它这是一个编辑器，用来编辑代码的。
+	- **下载 VS Code**
+		- 打开你的浏览器（比如Chrome、Edge）。
+		- 在地址栏输入：https://code.visualstudio.com/，然后按回车。
+			- 进入官网后，点击页面中间的大蓝色按钮 **"Download for Windows"**（下载Windows版）。
+		- 下载会自动开始，文件会保存到你的电脑上（通常在“下载”文件夹里），文件名类似 VSCodeUserSetup-x.x.x.exe（x.x.x是版本号）。
+	- **安装 VS Code**
+		- 找到刚才下载的文件，双击打开它。
+		- 弹出一个安装向导窗口：
+			- 第一步：点 **"I accept the agreement"**（我接受协议），然后点击 **"Next"**（下一步）。
+			- 第二步：默认安装路径可以不用改，直接点 **"Next"**。
+			- 第三步：选择开始菜单文件夹，默认就好，再点 **"Next"**。
+			- 第四步：勾选你想要的选项（建议全勾上，尤其是“Add to PATH”和“Register Code as an editor”），然后点 **"Next"**。
+			- 最后：点 **"Install"**（安装），等待几秒钟，安装完成后再点 **"Finish"**（完成）。
+	- **打开 VS Code**
+		- 安装完成后，桌面上可能会有一个VS Code图标，双击它就能打开。
+		- 如果没有桌面图标，可以按键盘上的 **Windows键**（键盘上有Windows标志的那个），然后输入 Visual Studio Code，搜索到后点击打开。
+	- **简单使用**
+		- 打开后，你会看到一个欢迎界面。
+		- 点击左侧栏的 **文件图标**（像一张纸），然后点 **"New File"**（新建文件）。
+		- 输入一些文字，比如 Hello World，然后按 **Ctrl + S** 保存，选个位置（比如桌面），文件名可以写 test.txt。
+		- 保存后，你就成功创建并保存了一个文件！
+	- **中文**
+		- 界面是英文的，但可以用插件改成中文：
+			- 同样在扩展里搜 Chinese，安装 **"Chinese (Simplified) Language Pack"**，重启VS Code后就变成中文了。
