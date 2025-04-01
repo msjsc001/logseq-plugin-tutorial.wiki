@@ -1,9 +1,9 @@
  # 🌲Logseq 自然语言插件编写指南
 - 这是一个为 Logseq 用户设计的自然语言插件编写教程，帮助你掌握自然语言编程的方法。
-- 请把各步骤内容直接复制给 AI 叫 AI 提示着你弄即可，无须逐字学习！
+- 除开前言，可以把各步骤内容直接复制给 AI 叫 AI 提示着你直接弄即可，无须逐字学习！
 
-## 前言
-- 1、[前言](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E5%89%8D%E8%A8%80)
+## 🚩前言
+- 1、[请先看前言](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E8%AF%B7%E5%85%88%E7%9C%8B%E5%89%8D%E8%A8%80)
 
 ## 🚩基本准备
 - 1、[安装VScode](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E5%AE%89%E8%A3%85VScode)
