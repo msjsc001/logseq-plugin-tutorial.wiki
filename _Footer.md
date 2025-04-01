@@ -1,2 +1,170 @@
+- 我尽量用最简单的语言教会毫无基础的人如何用自然语言编写logseq插件（win系统下），你可以复制到你的logseq中看。
+- 注：
+	- 时间有限就先教会大家（高手请忽略本教程）怎么写插件，尾部简单的提及怎么发布到插件社区社区。最后编写时间，2025-03-18。
+	- 因为时间有限我现在只能写一个能把插件跑出来的大致流程，在下边教程基础上需要深化使用Cursor或有别的问题的的建议第一直接问grok、gemini 第二查找相关视频教程学习。
+	- 建议购买好Cursor的如果不打算冲Cursor的pro，建议到某宝买到周号（某宝）再进行操作，防止操作到中途提示冲pro聊天断掉，它的聊天是独立捆绑账号的。
+	- 这篇文可能有时效性，未来的AI写插件应该会更简单，未来如果本文无法适用时，请通过AI提问，寻找更好的解法。
+	- 这个教程动手和提问能力差耐心的，就别继续看下去，因为这篇文更多是一个流程引导，很多地方需要你与AI交流积极的动手完成。
+	- 另外其它工具理论上也是可以使用的GitHub Copilot、Roo Code（openrouter获取API），你要写obsidian插件也可以用这个方法（最重要的是把插件文档给AI读到）
+	- **最近实测Roo Code（vscode插件）+Gemini 2.5 pro（谷歌最新大模型） 用自然语言也会很顺畅**成本低很多，自行AI就行了。--2025-03-28
+		- 如果有Roo Code（vscode插件）+Gemini 2.5 pro（谷歌最新大模型）解决不了的问题，一般再使用GitHub Copilot（VscodeAI辅助）基本是无敌存在。
+	- 我最近把logseq的插件API整理成了md格式，等我有空上传，有这个很利于ai编写插件。
+---
+- 🚩**想写的好写的快的诀窍**，
+	- 因为时间有限我就只能简单说了，用logseq大纲写好你要的是什么，而后再用最好大语言模型再帮你的这个“需求大纲”让AI完善，告诉它“这是我需要AI帮我完成代码的伪代码大纲请帮我完善一下，和补充我没想到的必要功能与最佳实现路径”，AI给出完善的大纲后自己一定还要再细细的看看检查。而后就把这个大纲交给AI去写，后续有任何改动，基于这个大纲内的相关片段修改和AI交流，这样可以让AI理解你需要什么，也可以防止它乱改给代码改坏了。下边我给个例子。
+		- ![image](https://github.com/user-attachments/assets/bd8e0cf4-6c3b-4684-bb84-8a7e8f534d32)
+	- 案例：可以把伪代码用logseq写好后，更新到Cursor（或Roo Code）处理的文件夹中，提示AI“程序整体的结构在“伪代码.md”中。现在我要xx功能这是片段伪代码：[加上你的伪代码]
+		- ![image](https://github.com/user-attachments/assets/07aa41d7-ad20-418c-b6cd-a598802c83db)
+	- 你也可以让AI写一个md文件跟进你们在做什么，因为太过于复杂人很容易跟不上：下边是例子
+		- ![image](https://github.com/user-attachments/assets/28912fa8-593c-4dcb-8a21-30ec365565a1)
 
-- [Cursor纯自然语言编写logseq插件教程](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/Cursor%E7%BA%AF%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E7%BC%96%E5%86%99logseq%E6%8F%92%E4%BB%B6%E6%95%99%E7%A8%8B)
+---
+- 🚩**1、安装VScode**
+	- 这是一个编辑器，用来编辑代码的。
+	- **下载 VS Code**
+		- 打开你的浏览器（比如Chrome、Edge）。
+		- 在地址栏输入：https://code.visualstudio.com/，然后按回车。
+			- 进入官网后，点击页面中间的大蓝色按钮 **"Download for Windows"**（下载Windows版）。
+		- 下载会自动开始，文件会保存到你的电脑上（通常在“下载”文件夹里），文件名类似 VSCodeUserSetup-x.x.x.exe（x.x.x是版本号）。
+	- **安装 VS Code**
+		- 找到刚才下载的文件，双击打开它。
+		- 弹出一个安装向导窗口：
+			- 第一步：点 **"I accept the agreement"**（我接受协议），然后点击 **"Next"**（下一步）。
+			- 第二步：默认安装路径可以不用改，直接点 **"Next"**。
+			- 第三步：选择开始菜单文件夹，默认就好，再点 **"Next"**。
+			- 第四步：勾选你想要的选项（建议全勾上，尤其是“Add to PATH”和“Register Code as an editor”），然后点 **"Next"**。
+			- 最后：点 **"Install"**（安装），等待几秒钟，安装完成后再点 **"Finish"**（完成）。
+	- **打开 VS Code**
+		- 安装完成后，桌面上可能会有一个VS Code图标，双击它就能打开。
+		- 如果没有桌面图标，可以按键盘上的 **Windows键**（键盘上有Windows标志的那个），然后输入 Visual Studio Code，搜索到后点击打开。
+	- **简单使用**
+		- 打开后，你会看到一个欢迎界面。
+		- 点击左侧栏的 **文件图标**（像一张纸），然后点 **"New File"**（新建文件）。
+		- 输入一些文字，比如 Hello World，然后按 **Ctrl + S** 保存，选个位置（比如桌面），文件名可以写 test.txt。
+		- 保存后，你就成功创建并保存了一个文件！
+	- **中文**
+		- 界面是英文的，但可以用插件改成中文：
+			- 同样在扩展里搜 Chinese，安装 **"Chinese (Simplified) Language Pack"**，重启VS Code后就变成中文了。
+--- 
+- 🚩**1.2、准备开发环境**
+	- 安装Node.js
+		- Node.js 是一个运行 JavaScript 的工具，接下来的 Logseq 插件开发需要它，我们不用过多的了解它是什么，只要安装就好。
+		- 去官网 [[https://nodejs.org/en，下载LTS版按提示安装即可。安装后，打开终端（Windows](https://nodejs.org/en%EF%BC%8C%E4%B8%8B%E8%BD%BDLTS%E7%89%88%E6%8C%89%E6%8F%90%E7%A4%BA%E5%AE%89%E8%A3%85%E5%8D%B3%E5%8F%AF%E3%80%82%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%EF%BC%88Windows)](https://nodejs.org/en%EF%BC%8C%E4%B8%8B%E8%BD%BDLTS%E7%89%88%E6%8C%89%E6%8F%90%E7%A4%BA%E5%AE%89%E8%A3%85%E5%8D%B3%E5%8F%AF%E3%80%82%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%EF%BC%88Windows) 用 CMD 或 PowerShell），输入 node -v，如果显示版本号（比如 v20.x.x），说明安装成功。
+	- 安装依赖（在Cursor写好插件后才需要操作这步，AI一般会提示你这样操作，现在这步不需要操作）
+		- 打开命令提示符（Windows）
+		- 填入`cd 你的插件路径`后回车
+			- 比如` cd c:/logseq-word-count-plugin`
+		- 而后在c:/logseq-word-count-plugin> 下
+			- 填入“npm install”（安装依赖）
+			- 填入“npm run build”（构建插件）
+---
+- 🚩**2、安装Cursor**
+	- 这个是主要用于编写插件文件的自动AI编写代码软件，一般能免费使用14天。
+	- **1. 下载Cursor**
+		- 打开浏览器，输入网址：https://www.cursor.com/，按回车进入官网。
+			- 点击页面上的 **"Download"**（下载）按钮，系统是windows的就选择windows的。
+		- 选择 **"Windows"** 版本，点击下载，文件会自动保存到你的“下载”文件夹，文件名类似 Cursor-x.x.x.exe（x.x.x是版本号）。
+	- **2. 安装Cursor**
+		- 找到下载的文件，双击打开。
+		- 弹出的安装向导窗口：
+			- 点 **"I accept the agreement"**（我接受协议），然后点击 **"Next"**（下一步）。
+			- 默认安装路径可以不用改（通常是 C:Users\你的用户名AppDataLocalProgramsCursor），直接点 **"Next"**。
+			- 继续点 **"Next"**，直到看到 **"Install"**（安装），点击开始安装。
+			- 安装完成后，点 **"Finish"**（完成），Cursor会自动启动。
+			-
+			  > **注意**：安装Cursor不会覆盖或影响你现有的VS Code，它们是独立运行的两个程序。  
+	- 3.打开并初步设置Cursor
+		- 打开后（这个界面可能没有），如果Cursor会问你是否导入VS Code的设置和扩展：
+			- 选择 **"Import from VS Code"**（从VS Code导入），这样你的插件、主题等会自动同步过来。
+			- 如果不需要导入，可以选 **"Skip"**（跳过）。
+		- 第一次打开后的配置（第一个界面）
+			- Keyboard选择
+				- Default (VS Code)
+			- Language for Al （填写）
+				- 中文
+			- Codebase-wide（默认打开）
+				- Enabled
+			- AddTerminalCommand
+				- 有两项目选择
+				- +Install"code"command
+				- +Install"cursor"Continue （在这相的前边点一下变成小勾）
+			- 上边配置完后点击右下角 Continue
+		- 在VSCodeExtensions（第二个界面）
+			- 直接点Use Extensions
+		- 在Data Preferences（第三个界面）
+			- 看你意愿选择
+			- Help Improve Cursor（让Cursor收集数据优化）
+			- Privacy Mode（不让Cursor收集数据优化）
+			- 点击右下角 Continue
+		- 在You're all set!（此四个界面）
+			- 登录Log in
+			- 注册账号Sing Up（需要邮箱）
+			- 注册并登录后就可以使用了
+---
+- 🚩**3、使用Cursor写logseq插件**
+	- **1、注意到右上角齿轮旁，有左侧栏、底栏、右栏按钮**
+	- **2、汉化界面**
+		- 我们打开左侧栏，找到小积木的图标一般是“四个口字”组成的
+		- 输入Chinese后安装后重启软件就是中文界面
+		- 如果是之前安装过现在Cursor界面还是英文的，请卸载后再安装
+	- **3、插件编写，我们点开左（文件夹）、右栏（AI聊天界面）**
+		- 在左栏上选择“打开文件夹”一个你要为logseq插件存放文件夹的位置，文件夹名字请命名为“logseq-英文插件名-plugin”这样的格式。
+		- 选择好后在右侧填写需求（下变内容写好请复制到AI聊天窗）
+			- 我是一个完全零基础的程序小白，请你帮我写一个logseq笔记软件的【填入你的要求】插件需求是：
+				- 【写你具体需求】
+				- 另外，请结合我的需求我所有步骤和细节都由你来设计和完成。
+				- 另外，写完后请提示我接下来该如何才能用到logseq上，以及告诉我这些文件的作用，还有不能使用时怎么办，请尽量详细。
+			- 下边是logseq的API文档，请你些写前进行参考：
+				- https://github.com/logseq/logseq-plugin-samples
+					- 通过上边连接找到的 https://plugins-doc.logseq.com/logseq/caller
+						- 通过上边连接右侧找到的 https://logseq.github.io/plugins/
+	- 4、备注
+		- 一般只要使用上边的提示词就可以编写logseq插件了，编写好后
+			- AI会提示你怎么用比如如下AI都会提示你，只要按AI的来操作即可。以下是提示例子：
+				- **清理并重新安装依赖**
+				- **清理并重新安装依赖**
+				- **在 Logseq 中重新加载插件**
+				- **清理旧文件**
+				- **安装依赖**
+				- **构建项目**
+			- 请打开logseq 设置-高级设置-开发者模式
+			- 再打开 插件-手动导入插件-选择插件文件夹
+			- 就可以用了，如果有任何问题，回馈给AI就行
+		- 有任何不懂的请问AI
+			- Cursor内的ai或grok，基本都能搞定。
+			- 如果有重复出现3、5次同样的问题卡壳，叫AI思考更好的解决方式或其它解决方式，不要再重复去试。
+			- 在Cursor对话框内善用这些提示词“这个问题交给你全权去处理、请你帮我全部处理、你不能处理的告诉我我来处理、我想不到的请你帮我完善补充”
+		- 后期如果要**把插件传到官方社区**
+			- 1、把这个地址给AI https://github.com/logseq/marketplace 后问AI怎么把插件提交即可，基本按流程全部AI都能搞定，另外你也可以提示AI叫AI全权控制你的github让它自己操作，就更方便。
+			- 2、注意下边这段提示也提交给AI提示AI在“构建插件”注意规避问题
+				- 🔴🔴如果GitHub Actions 构建失败就在本地构建即可，不用再在GitHub Actions 反复构建。完全绕过 Actions执行！
+				- 插件构建的经验：失败的流程：
+					- 使用 GitHub Actions 自动构建（失败原因：配置复杂，TypeScript 编译问题）
+					- 使用 vite 构建（失败原因：配置问题，依赖复杂）
+					- 使用 npm run build（失败原因：构建脚本配置问题）
+				- 成功的流程：
+					- a. 准备文件：
+						- index.html (加载插件)
+						- index.js (插件逻辑)
+						- manifest.json (插件配置)
+						- icon.svg (插件图标)
+						- README.md (说明文档)
+					- b. 构建命令：
+						- mkdir -p dist
+						- cp index.js index.html manifest.json icon.svg README.md dist/
+						- cd ..
+						- Compress-Archive -Path dist/* -DestinationPath logseq-word-count-plugin.zip -Force
+					- c. 手动发布：
+						- 在 GitHub 创建新的 Release
+						- 上传生成的 zip 文件
+					- 下次构建建议：
+						- 保持简单，使用纯 JavaScript 而不是 TypeScript
+						- 使用本地手动构建而不是复杂的自动化流程
+						- 使用 PowerShell 的 Compress-Archive 命令打包
+						- 手动创建 Release 并上传文件
+					- 关键点：
+						- 确保 index.html 正确引用了 Logseq 的库和插件文件
+						- 保证所有必需文件都被复制到 dist 目录
+						- zip 文件必须包含所有文件且在根目录下
+						- Release 时手动上传构建好的 zip 文件
+					- 这样的流程虽然不是全自动的，但是简单可靠，适合快速迭代开发。等插件稳定后，再考虑添加自动化构建流程。
