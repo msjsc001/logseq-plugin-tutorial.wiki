@@ -1,3 +1,2 @@
 - [主页](./Home)
-- [GitHub 仓库](https://github.com/msjsc001/logseq-plugin-tutorial)
 - 本 Wiki 最后更新于 2025 年 4 月 1 日。
