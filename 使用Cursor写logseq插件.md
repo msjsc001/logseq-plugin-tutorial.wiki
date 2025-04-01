@@ -15,3 +15,6 @@
 				- https://github.com/logseq/logseq-plugin-samples
 					- 通过上边连接找到的 https://plugins-doc.logseq.com/logseq/caller
 						- 通过上边连接右侧找到的 https://logseq.github.io/plugins/
+
+## 🚩API文档可以使用我打包好的md文件给AI看效果更佳
+- [logseq-api文档.zip](https://github.com/msjsc001/logseq-plugin-tutorial/blob/main/logseq-api%E6%96%87%E6%A1%A3.zip)
