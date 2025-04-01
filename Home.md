@@ -2,11 +2,6 @@
 - 这是一个为 Logseq 用户设计的自然语言插件编写教程，帮助你掌握自然语言编程的方法。
 - 除开前言，可以把各步骤内容直接复制给 AI 叫 AI 提示着你直接弄即可，无须逐字学习！
 
-# 🥫本文能达到的效果
-- 下图是我通过自然语言写的第一个logseq插件功能是“页面文字统计”，**从写到发布到社区中途没有编辑过1次代码**！
-- ![image](https://github.com/user-attachments/assets/430f1707-83d8-4334-bd2f-d5d6dff7e24a)
-- 你可以把本项目作为你第一个开发的模板提交给AI叫AI在此基础上开发，它是一个完整可编辑的项目：[项目地址　logseq-word-count-plugin](https://github.com/msjsc001/logseq-word-count-plugin)
-
 ## 🚩前言
 - 1、[请先看前言](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E8%AF%B7%E5%85%88%E7%9C%8B%E5%89%8D%E8%A8%80)
 
@@ -28,3 +23,8 @@
 - [下边资料需结合开发模板　logseq-word-count-plugin　使用](https://github.com/msjsc001/logseq-word-count-plugin)
 - [推送插件市场步骤](https://github.com/msjsc001/logseq-word-count-plugin/blob/main/%E6%8E%A8%E9%80%81%E6%8F%92%E4%BB%B6%E5%B8%82%E5%9C%BA%E6%AD%A5%E9%AA%A4.md)
 - [打包流程](https://github.com/msjsc001/logseq-word-count-plugin/blob/main/%E6%89%93%E5%8C%85%E6%B5%81%E7%A8%8B.md)
+
+# 🥫本教程能达到的效果
+- 下图是我通过自然语言写的第一个logseq插件功能是“页面文字统计”，**从写到发布到社区中途没有编辑过1次代码**！
+- ![image](https://github.com/user-attachments/assets/430f1707-83d8-4334-bd2f-d5d6dff7e24a)
+- 你可以把本项目作为你第一个开发的模板提交给AI叫AI在此基础上开发，它是一个完整可编辑的项目：[项目地址　logseq-word-count-plugin](https://github.com/msjsc001/logseq-word-count-plugin)
