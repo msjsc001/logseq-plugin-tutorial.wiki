@@ -5,7 +5,7 @@
 # 🥫本文能达到的效果
 - 下图是我通过自然语言写的第一个logseq插件功能是“页面文字统计”，**从写到发布到社区中途没有编辑过1次代码**！
 - ![image](https://github.com/user-attachments/assets/430f1707-83d8-4334-bd2f-d5d6dff7e24a)
-- [项目地址　logseq-word-count-plugin](https://github.com/msjsc001/logseq-word-count-plugin)
+- 你可以把本项目作为你第一个开发的模板：[项目地址　logseq-word-count-plugin](https://github.com/msjsc001/logseq-word-count-plugin)
 
 ## 🚩前言
 - 1、[请先看前言](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E8%AF%B7%E5%85%88%E7%9C%8B%E5%89%8D%E8%A8%80)
