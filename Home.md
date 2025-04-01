@@ -23,4 +23,7 @@
 ## 🚩心得分享
 - 7、[想写的好写的快的心得分享](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E6%83%B3%E5%86%99%E7%9A%84%E5%A5%BD%E5%86%99%E7%9A%84%E5%BF%AB%E7%9A%84%E5%BF%83%E5%BE%97%E5%88%86%E4%BA%AB)
 
-
+## 🚩其它资源(给AI看的资料)
+- [logseq-api文档.zip](https://github.com/msjsc001/logseq-plugin-tutorial/blob/main/logseq-api%E6%96%87%E6%A1%A3.zip)
+- [推送插件市场步骤](https://github.com/msjsc001/logseq-word-count-plugin/blob/main/%E6%8E%A8%E9%80%81%E6%8F%92%E4%BB%B6%E5%B8%82%E5%9C%BA%E6%AD%A5%E9%AA%A4.md)
+- [打包流程](https://github.com/msjsc001/logseq-word-count-plugin/blob/main/%E6%89%93%E5%8C%85%E6%B5%81%E7%A8%8B.md)
