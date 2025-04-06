@@ -11,7 +11,7 @@
 - 1、[安装VScode](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E5%AE%89%E8%A3%85VScode)
 - 2、[准备开发环境](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E5%87%86%E5%A4%87%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
 - 3、[安装Cursor](https://github.com/msjsc001/logseq-plugin-tutorial/wiki/%E5%AE%89%E8%A3%85Cursor) 
-	- 对于第3、步和第4、步，目前我更推荐使用`VScode编辑器+RooCode插件+Gemini 2.5 Pro模型`这里就不具体写更新如何使用了网上很多教程。这里的`安装Cursor`、`使用Cursor写logseq插件`依然是个好的参考，但编程效果就目前而言最好性价比的是`VScode编辑器+RooCode插件+Gemini 2.5 Pro模型`。之前 `Cursor` 是最好的几乎市面上的主流工具和模型我都有测试过，如果你在用`Cursor`我更推荐使用`Gemini 2.5 Pro`配合-20250401
+	- 对于第3、步和第4、步，目前我更推荐使用`VScode编辑器+Cline插件+Gemini 2.5 Pro模型`这里就不具体写更新如何使用了网上很多教程。这里的`安装Cursor`、`使用Cursor写logseq插件`依然是个好的参考，但编程效果就目前而言最好性价比的是`VScode编辑器+Cline 插件+Gemini 2.5 Pro模型`。之前 `Cursor` 是最好的几乎市面上的主流工具和模型我都有测试过，如果你在用`Cursor`我更推荐使用`Gemini 2.5 Pro`配合-20250401
 
 ---
 ## 🚩插件编写、使用、同步到官方
