@@ -1,6 +1,6 @@
 # 🌲Logseq 自然语言插件编写指南 / Logseq Natural Language Plugin Writing Guide
-- 这是一个为 Logseq 用户设计的自然语言插件编写教程，帮助你掌握自然语言编程的方法流程，安装所需环境后按流程走输入需求加以耐心最快30分钟就能获得一个简单的插件，并且发布到社区。
-- This is a tutorial designed for Logseq users on writing plugins using natural language. It helps you master the workflow of natural language programming. After installing the required environment, follow the process, input your requirements, and with some patience, you can create a simple plugin in as little as 30 minutes and publish it to the community.
+- 这是一个为 Logseq 用户设计的自然语言插件编写教程，帮助你掌握自然语言编程的方法流程，安装所需环境后按流程走输入需求加以耐心最快30分钟就能获得一个简单的插件，并且发布到社区。如果你的母语不是中文，可以用翻译软件阅读。
+- This is a tutorial designed for Logseq users on writing plugins using natural language. It helps you master the workflow of natural language programming. After installing the required environment, follow the process, input your requirements, and with some patience, you can create a simple plugin in as little as 30 minutes and publish it to the community.If your native language is not Chinese, you can use translation software to read.
 
 ---
 ## 🚩前言
